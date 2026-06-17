@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "title_de": "Wie entwickelt sich das Rauchen in Deutschland?",
+    "title_en": "How is smoking developing in Germany?",
+    "title_ar": "كيف يتطور التدخين في ألمانيا؟",
+    "einleitung_de": "Der Text beschreibt das Thema Rauchen in Deutschland. Es gibt eine Diskussion: Ist der Rückgang der Raucherzahlen ein Erfolg der Politik, oder gibt es neue Gefahren durch verändertes Rauchen?",
+    "einleitung_en": "The text describes the topic of smoking in Germany. There is a debate: Is the decline in smoker numbers a success of politics, or are there new dangers due to changed smoking habits?",
+    "einleitung_ar": "يصف النص موضوع التدخين في ألمانيا. هناك نقاش دائر: هل انخفاض عدد المدخنين نجاح للسياسة، أم أن هناك مخاطر جديدة بسبب تغير عادات التدخين؟",
+    "pro_de": [
+      "Die sinkenden Raucherzahlen zeigen, dass Aufklärungskampagnen gut funktionieren.",
+      "Strengere Gesetze für Nichtraucher reduzieren das Passivrauchen an öffentlichen Orten deutlich."
+    ],
+    "pro_en": [
+      "The declining smoker numbers show that awareness campaigns are working well.",
+      "Stricter laws for non-smokers significantly reduce secondhand smoke in public places."
+    ],
+    "pro_ar": [
+      "تظهر أرقام المدخنين الآخذة في الانخفاض أن حملات التوعية تعمل بشكل جيد.",
+      "تقلل القوانين الأكثر صرامة لغير المدخنين بشكل كبير من التدخين السلبي في الأماكن العامة."
+    ],
+    "contra_de": [
+      "Obwohl es weniger Raucher gibt, wird insgesamt immer noch sehr viel geraucht.",
+      "Durch Werbung, Medien und Freunde fangen viele Jugendliche immer früher mit dem Rauchen an."
+    ],
+    "contra_en": [
+      "Although there are fewer smokers, a very large amount is still smoked overall.",
+      "Through advertising, media, and friends, many young people start smoking earlier and earlier."
+    ],
+    "contra_ar": [
+      "على الرغم من وجود عدد أقل von المدخنين، إلا أنه لا يزال يتم تدخين كميات كبيرة جداً بشكل عام.",
+      "من خلال الإعلانات ووسائل الإعلام والأصدقاء، يبدأ العديد من الشباب التدخين في سن مبكرة أكثر فأكثر."
+    ],
+    "pers_erfahrung_de": "Was meine persönlichen Erfahrungen betrifft, so gibt es in meinem Heimatland Syrien fast keine strengen Gesetze gegen das Rauchen und es ist in der Gesellschaft sehr akzeptiert.",
+    "pers_erfahrung_en": "As for my personal experiences, in my home country Syria there are almost no strict laws against smoking and it is very accepted in society.",
+    "pers_erfahrung_ar": "بالنسبة لتجاربي الشخصية، لا توجد في بلدي الأم سوريا أي قوانين صارمة ضد التدخين تقريباً، وهو مقبول جداً في المجتمع.",
+    "dialog": [
+      {
+        "role": "Schüler A",
+        "de": "Hallo, ich freue mich, heute mit dir über das Thema „Rauchen in Deutschland“ zu sprechen. Der Text zeigt, dass die Zahl der Raucher insgesamt zwar abnimmt, aber gleichzeitig mehr Zigaretten geraucht werden und viele Jugendliche immer früher damit anfangen. Was hältst du davon?",
+        "en": "Hello, I'm glad to talk with you today about the topic of 'Smoking in Germany'. The text shows that although the number of smokers is decreasing overall, more cigarettes are being smoked at the same time and many young people are starting earlier and earlier. What do you think?",
+        "ar": "مرحباً، يسعدني التحدث معك اليوم حول موضوع 'التدخين في ألمانيا'. يظهر النص أنه على الرغم من تراجع عدد المدخنين إجمالاً، إلا أنه يتم تدخين المزيد من السجائر في نفس الوقت ويبدأ العديد من الشباب في التدخين في سن مبكرة أكثر فأكثر. ما رأيك في ذلك؟"
+      },
+      {
+        "role": "Schüler B",
+        "de": "Hallo! Ich finde es besorgniserregend, dass besonders junge Menschen immer früher rauchen. Es zeigt, dass der Einfluss von Werbung, Freunden und Vorbildern immer noch sehr stark ist. Wie siehst du das?",
+        "en": "Hello! I find it worrying that young people in particular are smoking earlier and earlier. It shows that the influence of advertising, friends, and role models is still very strong. How do you see this?",
+        "ar": "مرحباً! أجد أنه من المقلق أن يبدأ الشباب بالذات التدخين في سن مبكرة أكثر فأكثر. هذا يظهر أن تأثير الإعلانات والأصدقاء والقدوة لا يزال قوياً للغاية. كيف ترى أنت ذلك؟"
+      },
+      {
+        "role": "Schüler A",
+        "de": "Ja, das sehe ich genauso. Besonders durch Filme und Prominente wird das Rauchen als „cool“ dargestellt. Viele Jugendliche wollen dazugehören und probieren es aus, ohne über die Folgen nachzudenken.",
+        "en": "Yes, I see it the same way. Especially through films and celebrities, smoking is presented as 'cool'. Many teenagers want to belong and try it out without thinking about the consequences.",
+        "ar": "نعم، أرى الأمر تماماً بنفس الطريقة. خاصة من خلال الأفلام والمشاهير، يتم تقديم التدخين على أنه أمر 'رائع'. يريد العديد من المراهقين الانتماء وتجربته دون التفكير في العواقب."
+      },
+      {
+        "role": "Schüler B",
+        "de": "Genau. Viele denken, dass Rauchen ihnen mehr Selbstbewusstsein gibt oder sie erwachsener wirken lässt. Dabei vergessen sie, dass Nikotin süchtig macht und Rauchen ernsthafte Gesundheitsschäden verursacht.",
+        "en": "Exactly. Many think that smoking gives them more self-confidence or makes them look more mature. At the same time, they forget that nicotine is addictive and smoking causes serious health damage.",
+        "ar": "بالظبط. يعتقد الكثيرون أن التدخين يمنحهم المزيد من الثقة بالنفس أو يجعلهم يبدون أكثر نضجاً. وفي نفس الوقت ينسون أن النيكوتين يسبب الإدمان وأن التدخين يسبب أضراراً صحية جسيمة."
+      }
+    ],
+    "schluss_de": "Zusammenfassend denke ich, dass nur eine Mischung aus Verboten, höheren Preisen und Aufklärung an Schulen den Einstieg von Jugendlichen verhindern kann.",
+    "schluss_en": "In summary, I think that only a mix of bans, higher prices, and education in schools can prevent young people from starting.",
+    "schluss_ar": "باختصار، أعتقد أن مزيجاً فقط من الحظر والأسعار المرتفعة والتوعية في المدارس يمكن أن يمنع الشباب من البدء في التدخين.",
+    "keywords": "Rauchen, Gesundheit, Präventionskampagnen, Sucht, Werbeverbot"
+  },
+  {
+    "id": 2,
+    "title_de": "Verbot von Gewaltspielen: Pro und Kontra",
+    "title_en": "Ban on violent games: Pros and Cons",
+    "title_ar": "حظر ألعاب العنف: المؤيدون والمعارضون",
+    "einleitung_de": "Der Text zeigt die Diskussion, ob ein staatliches Verbot von gewalttätigen Computerspielen dabei hilft, Gewalt bei Jugendlichen zu verhindern.",
+    "einleitung_en": "The text shows the discussion on whether a state ban on violent computer games helps prevent violence among young people.",
+    "einleitung_ar": "يوضح النص النقاش حول ما إذا كان حظر الحكومة لألعاب الكمبيوتر العنيفة يساعد في منع العنف لدى الشباب.",
+    "pro_de": [
+      "Brutale Spiele verharmlosen reale Gewalt und zeigen Jugendlichen falsche Lösungen für Probleme.",
+      "Ein Verbot schützt Kinder vor schlechten Einflüssen in ihrer Freizeit."
+    ],
+    "pro_en": [
+      "Brutal games downplay real violence and show young people wrong solutions to problems.",
+      "A ban protects children from bad influences in their free time."
+    ],
+    "pro_ar": [
+      "تستهين الألعاب الوحشية بالعنف الحقيقي وتظهر للشباب حلولاً خاطئة للمشاكل.",
+      "الحظر يحمي الأطفال من التأثيرات السيئة في أوقات فراغهم."
+    ],
+    "contra_de": [
+      "Computerspiele sind nicht der einzige Grund für Gewalt; die Familie und das soziale Umfeld sind viel wichtiger.",
+      "Ein Verbot löst das Problem nicht an der Wurzel und ist im Internetzeitalter sowieso schwer zu kontrollieren."
+    ],
+    "contra_en": [
+      "Computer games are not the only reason for violence; the family and social environment are much more important.",
+      "A ban does not solve the root of the problem and is difficult to control in the internet age anyway."
+    ],
+    "contra_ar": [
+      "ألعاب الكمبيوتر ليست السبب الوحيد للعنف; فالأسرة والبيئة الاجتماعية أكثر أهمية بكثير.",
+      "الحظر لا يحل المشكلة من جذورها ويصعب السيطرة عليه في عصر الإنترنت على أي حال."
+    ],
+    "pers_erfahrung_de": "Was meine persönlichen Erfahrungen betrifft, so spielen digitale Gewaltspiele in Syrien keine große Rolle in der Gesellschaft, weil es dort andere Probleme gibt.",
+    "pers_erfahrung_en": "As for my personal experiences, digital violent games do not play a big role in society in Syria because there are other problems there.",
+    "pers_erfahrung_ar": "بالنسبة لتجاربي الشخصية، لا تلعب ألعاب العنف الرقمية دوراً كبيراً في المجتمع في سوريا لأن هناك مشاكل أخرى هناك.",
+    "dialog": [
+      {
+        "role": "Schüler A",
+        "de": "Hallo! Der Text zeigt, dass es umstritten ist, ob gewalttätige Computerspiele tatsächlich eine Ursache für Gewalt sind oder ob andere Faktoren wichtiger sind. Was hältst du davon?",
+        "en": "Hello! The text shows it is controversial whether violent computer games are actually a cause of violence or if other factors are more important. What do you think?",
+        "ar": "مرحباً! يوضح النص أن هناك جدلاً حول ما إذا كانت ألعاب الكمبيوتر العنيفة هي بالفعل سبب للعنف أم أن عوامل أخرى أكثر أهمية. ما رأيك في ذلك؟"
+      },
+      {
+        "role": "Schüler B",
+        "de": "Hallo! Ich finde, dass Gewaltspiele einen negativen Einfluss auf Jugendliche haben können. Besonders Kinder, die sich allein oder ausgeschlossen fühlen, könnten sich an falschen Vorbildern orientieren. Wie siehst du das?",
+        "en": "Hello! I think that violent games can have a negative impact on young people. Especially children who feel alone or excluded might orient themselves toward wrong role models. How do you see this?",
+        "ar": "مرحباً! أعتقد أن ألعاب العنف يمكن أن تؤثر سلباً على الشباب. خاصة الأطفال الذين يشعرون بالوحدة أو التهميش قد يتخذون قدوة خاطئة. كيف ترى أنت هذا الأمر؟"
+      },
+      {
+        "role": "Schüler A",
+        "de": "Ich sehe das etwas anders. Viele Studien zeigen, dass es keinen klaren Zusammenhang zwischen pflegendem Spielen und Gewalt gibt. Die meisten Spieler wissen genau, dass es nur ein Spiel ist.",
+        "en": "I see it a bit differently. Many studies show that there is no clear connection between playing violent games and real violence. Most players know exactly that it is just a game.",
+        "ar": "أرى الأمر بشكل مختلف قليلاً. تظهر العديد من الدراسات أنه لا توجد علاقة واضحة بين ألعاب العنف والعنف الحقيقي. معظم اللاعبين يعرفون تماماً أنها مجرد لعبة."
+      },
+      {
+        "role": "Schüler B",
+        "de": "Das mag sein, aber nicht alle Jugendlichen können das so gut unterscheiden. Besonders in einer schwierigen Lebenssituation kann es gefährlich sein, wenn sie Gewalt als Lösung sehen.",
+        "en": "That may be, but not all young people can distinguish it so well. Especially in a difficult life situation, it can be dangerous if they see violence as a solution.",
+        "ar": "قد يكون هذا صحيحاً، ولكن ليس كل الشباب يستطيعون التمييز بينهما بشكل جيد. خاصة في المواقف الحياتية الصعبة، يمكن أن يكون الأمر خطيراً إذا رأوا العنف كحل."
+      }
+    ],
+    "schluss_de": "Vielleicht können wir uns darauf einigen, dass ein Verbot schwer umzusetzen ist. Deshalb sind Medienkompetenz und Alterskontrollen bessere Alternativen.",
+    "schluss_en": "Perhaps we can agree that a ban is hard to implement. Therefore, media literacy and age controls are better alternatives.",
+    "schluss_ar": "ربما يمكننا الاتفاق على أن الحظر يصعب تطبيقه. لذلك، فإن الوعي الإعلامي والرقابة على السن هما بديلان أفضل.",
+    "keywords": "Gewaltspiele, Jugendschutz, Killerspiele, Medienkompetenz, Alterskontrolle"
+  },
+  {
+    "id": 3,
+    "title_de": "Hochzeit nur zu zweit",
+    "title_en": "Wedding just for two",
+    "title_ar": "زفاف لشخصين فقط",
+    "einleitung_de": "Der Text beschreibt den Trend, dass viele moderne Paare eine kleine, intime Hochzeit ohne Gäste und weit weg von zu Hause feiern.",
+    "einleitung_en": "The text describes the trend that many modern couples celebrate a small, intimate wedding without guests and far away from home.",
+    "einleitung_ar": "يصف النص الاتجاه السائد المتمثل في احتفال العديد من الأزواج العصريين بحفل زفاف صغير وحميم بدون ضيوف وبعيداً عن المنزل.",
+    "pro_de": [
+      "Eine kleine Hochzeit spart viel Geld und ist für das Paar viel stressfreier.",
+      "Das Brautpaar muss sich nicht an traditionelle Regeln und Erwartungen halten."
+    ],
+    "pro_en": [
+      "A small wedding saves a lot of money and is much less stressful for the couple.",
+      "The bridal couple does not have to adhere to traditional rules and expectations."
+    ],
+    "pro_ar": [
+      "حفل الزفاف الصغير يوفر الكثير من المال ويكون أقل توتراً بالنسبة للزوجين.",
+      "لا يتعين على العروسين الالتزام بالقواعد والتوقعات التقليدية."
+    ],
+    "contra_de": [
+      "Die Familie und enge Freunde können sich ausgeschlossen und verletzt fühlen.",
+      "Man hat an diesem wichtigen Tag keine gemeinsamen Erinnerungen mit den wichtigsten Menschen im Leben."
+    ],
+    "contra_en": [
+      "Family and close friends can feel excluded and hurt.",
+      "On this important day, you have no shared memories with the most important people in your life."
+    ],
+    "contra_ar": [
+      "يمكن أن تشعر العائلة والأصدقاء المقربون بالإقصاء والأذى.",
+      "في هذا اليوم المهم، لا تملك ذكريات مشتركة مع أهم الأشخاص في حياتك."
+    ],
+    "pers_erfahrung_de": "Was meine persönlichen Erfahrungen betrifft, so sind Hochzeiten in Syrien riesige Feste mit Hunderten von Gästen, bei denen die ganze Familie zusammen feiert.",
+    "pers_erfahrung_en": "As for my personal experiences, weddings in Syria are huge celebrations with hundreds of guests, where the whole family celebrates together.",
+    "pers_erfahrung_ar": "بالنسبة لتجاربي الشخصية، فإن حفلات الزفاف في سوريا هي احتفالات ضخمة تضم مئات الضيوف، حيث تحتفل العائلة بأكملها معاً.",
+    "dialog": [
+      {
+        "role": "Schüler A",
+        "de": "Hallo! Der Text beschreibt ein Paar, das sich entschieden hat, ohne Gäste zu heiraten. Sie wollten eine intime Hochzeit ohne großen finanziellen Aufwand. Was hältst du davon?",
+        "en": "Hello! The text describes a couple that decided to marry without guests. They wanted an intimate wedding without major financial expense. What do you think?",
+        "ar": "مرحباً! يصف النص زوجين قررا الزواج بدون ضيوف. لقد أرادا زفافاً حميماً دون أعباء مالية كبيرة. ما رأيك في ذلك؟"
+      },
+      {
+        "role": "Schüler B",
+        "de": "Hallo! Ich finde, es ist eine interessante Entscheidung, die Mut erfordert. Aber für mich gehört die Familie einfach dazu. Eine Hochzeit ist doch ein gemeinsames Fest. Wie siehst du das?",
+        "en": "Hello! I find it an interesting decision that requires courage. But for me, family simply belongs. A wedding is a shared celebration, after all. How do you see this?",
+        "ar": "مرحباً! أجد أنه قرار مثير للاهتمام يتطلب شجاعة. لكن بالنسبة لي، العائلة جزء أساسي لا غنى عنه. فالزفاف في النهاية هو احتفال مشترك. كيف ترى هذا الأمر؟"
+      },
+      {
+        "role": "Schüler A",
+        "de": "Ich denke, dass eine Hochzeit in erster Linie ein Moment zwischen zwei Menschen ist. Viele fühlen sich durch traditionelle, riesige Hochzeiten extrem gestresst.",
+        "en": "I think that a wedding is primarily a moment between two people. Many feel extremely stressed by traditional, huge weddings.",
+        "ar": "أعتقد أن الزفاف هو في المقام الأول لحظة بين شخصين. يشعر الكثير من الناس بضغط وتوتر هائلين بسبب حفلات الزفاف التقليدية الضخمة."
+      },
+      {
+        "role": "Schüler B",
+        "de": "Das verstehe ich, aber enge Freunde und Eltern würden sich bestimmt zutiefst verletzt fühlen, wenn sie bei diesem Schritt nicht dabei sein dürfen.",
+        "en": "I understand that, but close friends and parents would certainly feel deeply hurt if they are not allowed to be present at this step.",
+        "ar": "أتفهم ذلك، ولكن الأصدقاء المقربين والوالدين سيشعرون بالتأكيد بجرح عميق إذا لم يُسمح لهم بمشاركتهم هذه الخطوة."
+      }
+    ],
+    "schluss_de": "Zusammenfassend gibt es keine perfekte Antwort; ein guter Kompromiss ist eine kleine Hochzeit und später eine entspannte Feier mit Freunden.",
+    "schluss_en": "In summary, there is no perfect answer; a good compromise is a small wedding and a relaxed celebration with friends later.",
+    "schluss_ar": "باختصار، لا توجد إجابة مثالية؛ الحل الوسط الجيد هو حفل زفاف صغير واحتفال مريح مع الأصدقاء لاحقاً.",
+    "keywords": "Hochzeitszeremonie, Standesbeamter, Flitterwochen, Finanzieller Aufwand, Intimität"
+  }
+]

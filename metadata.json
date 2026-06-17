@@ -1,0 +1,6 @@
+{
+  "name": "B2 Trainer",
+  "description": "TELC B2 discussion and dialogue preparation tool for German language learners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
